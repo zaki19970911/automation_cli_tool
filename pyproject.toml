@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "automation-cli-tool"
+version = "0.1.0"
+description = "An automation command-line tool."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+automation-cli = "automation_cli_tool.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
