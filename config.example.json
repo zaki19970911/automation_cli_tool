@@ -1,0 +1,8 @@
+{
+  "categories": {
+    "documents": [".pdf", ".doc", ".docx", ".txt"],
+    "spreadsheets": [".csv", ".xls", ".xlsx"],
+    "images": [".jpg", ".jpeg", ".png", ".gif"]
+  },
+  "unknown_category": "others"
+}
